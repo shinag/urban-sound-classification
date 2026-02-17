@@ -1,0 +1,22 @@
+# virtual env
+venv/
+
+# dataset
+data/UrbanSound8K/
+
+# audio files
+*.wav
+*.mp3
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# mac
+.DS_Store
+
+# models
+*.h5
+*.pth
+*.pt
