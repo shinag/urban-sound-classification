@@ -28,13 +28,28 @@ Automatically identifying these sounds enables smart city noise monitoring, surv
 
 ## Project Structure
 
+```
 urban-sound-classifier/
 │
-├── src/ # training and feature modules
-├── notebooks/ # EDA notebook
-├── data/ # dataset instructions only
-├── run.py # main entry point
-└── requirements.txt
+├── src/                 # training and feature modules
+│   ├── data_loader.py
+│   ├── features.py
+│   ├── train_classical.py
+│   ├── train_mlp.py
+│   ├── train_cnn1d.py
+│   ├── train_cnn2d.py
+│   └── train_autogluon.py
+│
+├── notebooks/           # EDA notebook
+│   └── eda.ipynb
+│
+├── data/                # dataset instructions only
+│   └── README.md
+│
+├── run.py               # main entry point
+├── requirements.txt
+└── README.md
+```
 
 ---
 
